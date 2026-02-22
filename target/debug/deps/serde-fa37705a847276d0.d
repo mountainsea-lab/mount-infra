@@ -1,0 +1,14 @@
+/Volumes/wdata/mountainsea-lab/mount-infra/target/debug/deps/serde-fa37705a847276d0.d: /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/serde-1.0.228/src/lib.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/serde-1.0.228/src/integer128.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/serde-1.0.228/src/private/mod.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/serde-1.0.228/src/private/de.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/serde-1.0.228/src/private/ser.rs /Volumes/wdata/mountainsea-lab/mount-infra/target/debug/build/serde-c0c83e196afbc015/out/private.rs
+
+/Volumes/wdata/mountainsea-lab/mount-infra/target/debug/deps/libserde-fa37705a847276d0.rlib: /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/serde-1.0.228/src/lib.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/serde-1.0.228/src/integer128.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/serde-1.0.228/src/private/mod.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/serde-1.0.228/src/private/de.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/serde-1.0.228/src/private/ser.rs /Volumes/wdata/mountainsea-lab/mount-infra/target/debug/build/serde-c0c83e196afbc015/out/private.rs
+
+/Volumes/wdata/mountainsea-lab/mount-infra/target/debug/deps/libserde-fa37705a847276d0.rmeta: /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/serde-1.0.228/src/lib.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/serde-1.0.228/src/integer128.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/serde-1.0.228/src/private/mod.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/serde-1.0.228/src/private/de.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/serde-1.0.228/src/private/ser.rs /Volumes/wdata/mountainsea-lab/mount-infra/target/debug/build/serde-c0c83e196afbc015/out/private.rs
+
+/Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/serde-1.0.228/src/lib.rs:
+/Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/serde-1.0.228/src/integer128.rs:
+/Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/serde-1.0.228/src/private/mod.rs:
+/Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/serde-1.0.228/src/private/de.rs:
+/Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/serde-1.0.228/src/private/ser.rs:
+/Volumes/wdata/mountainsea-lab/mount-infra/target/debug/build/serde-c0c83e196afbc015/out/private.rs:
+
+# env-dep:OUT_DIR=/Volumes/wdata/mountainsea-lab/mount-infra/target/debug/build/serde-c0c83e196afbc015/out

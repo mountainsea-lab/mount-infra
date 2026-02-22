@@ -1,0 +1,10 @@
+/Volumes/wdata/mountainsea-lab/mount-infra/target/debug/deps/tower_cookies-993c2680ef84089d.d: /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/tower-cookies-0.11.0/src/lib.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/tower-cookies-0.11.0/src/extract.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/tower-cookies-0.11.0/src/service/mod.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/tower-cookies-0.11.0/src/service/future.rs
+
+/Volumes/wdata/mountainsea-lab/mount-infra/target/debug/deps/libtower_cookies-993c2680ef84089d.rlib: /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/tower-cookies-0.11.0/src/lib.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/tower-cookies-0.11.0/src/extract.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/tower-cookies-0.11.0/src/service/mod.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/tower-cookies-0.11.0/src/service/future.rs
+
+/Volumes/wdata/mountainsea-lab/mount-infra/target/debug/deps/libtower_cookies-993c2680ef84089d.rmeta: /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/tower-cookies-0.11.0/src/lib.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/tower-cookies-0.11.0/src/extract.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/tower-cookies-0.11.0/src/service/mod.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/tower-cookies-0.11.0/src/service/future.rs
+
+/Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/tower-cookies-0.11.0/src/lib.rs:
+/Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/tower-cookies-0.11.0/src/extract.rs:
+/Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/tower-cookies-0.11.0/src/service/mod.rs:
+/Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/tower-cookies-0.11.0/src/service/future.rs:

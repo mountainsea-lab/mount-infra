@@ -1,0 +1,10 @@
+/Volumes/wdata/mountainsea-lab/mount-infra/target/debug/deps/icu_normalizer-3a8fcb4a67a426a6.d: /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/icu_normalizer-2.1.1/src/lib.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/icu_normalizer-2.1.1/src/properties.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/icu_normalizer-2.1.1/src/provider.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/icu_normalizer-2.1.1/src/uts46.rs
+
+/Volumes/wdata/mountainsea-lab/mount-infra/target/debug/deps/libicu_normalizer-3a8fcb4a67a426a6.rlib: /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/icu_normalizer-2.1.1/src/lib.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/icu_normalizer-2.1.1/src/properties.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/icu_normalizer-2.1.1/src/provider.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/icu_normalizer-2.1.1/src/uts46.rs
+
+/Volumes/wdata/mountainsea-lab/mount-infra/target/debug/deps/libicu_normalizer-3a8fcb4a67a426a6.rmeta: /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/icu_normalizer-2.1.1/src/lib.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/icu_normalizer-2.1.1/src/properties.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/icu_normalizer-2.1.1/src/provider.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/icu_normalizer-2.1.1/src/uts46.rs
+
+/Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/icu_normalizer-2.1.1/src/lib.rs:
+/Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/icu_normalizer-2.1.1/src/properties.rs:
+/Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/icu_normalizer-2.1.1/src/provider.rs:
+/Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/icu_normalizer-2.1.1/src/uts46.rs:

@@ -1,0 +1,10 @@
+/Volumes/wdata/mountainsea-lab/mount-infra/target/debug/deps/sea_query_binder-a3e9b6b2e1857e0a.d: /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/sea-query-binder-0.7.0/src/lib.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/sea-query-binder-0.7.0/src/sqlx_postgres.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/sea-query-binder-0.7.0/src/values.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/sea-query-binder-0.7.0/src/sqlx.rs
+
+/Volumes/wdata/mountainsea-lab/mount-infra/target/debug/deps/libsea_query_binder-a3e9b6b2e1857e0a.rlib: /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/sea-query-binder-0.7.0/src/lib.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/sea-query-binder-0.7.0/src/sqlx_postgres.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/sea-query-binder-0.7.0/src/values.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/sea-query-binder-0.7.0/src/sqlx.rs
+
+/Volumes/wdata/mountainsea-lab/mount-infra/target/debug/deps/libsea_query_binder-a3e9b6b2e1857e0a.rmeta: /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/sea-query-binder-0.7.0/src/lib.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/sea-query-binder-0.7.0/src/sqlx_postgres.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/sea-query-binder-0.7.0/src/values.rs /Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/sea-query-binder-0.7.0/src/sqlx.rs
+
+/Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/sea-query-binder-0.7.0/src/lib.rs:
+/Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/sea-query-binder-0.7.0/src/sqlx_postgres.rs:
+/Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/sea-query-binder-0.7.0/src/values.rs:
+/Volumes/wdata/rust/.cargo/registry/src/mirrors.ustc.edu.cn-5857e57f01837ef8/sea-query-binder-0.7.0/src/sqlx.rs:
