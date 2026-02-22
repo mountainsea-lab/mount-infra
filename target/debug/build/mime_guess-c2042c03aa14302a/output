@@ -1,1 +1,0 @@
-cargo:rustc-env=MIME_TYPES_GENERATED_PATH=/Volumes/wdata/mountainsea-lab/mount-infra/target/debug/build/mime_guess-c2042c03aa14302a/out/mime_types_generated.rs
